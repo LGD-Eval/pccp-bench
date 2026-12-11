@@ -19,3 +19,4 @@ Status: **inventory only, not a scored track.** These 69 rows are real FDA-autho
 2. Extract the PCCP description / modification protocol / impact assessment / acceptance criteria.
 3. Build 69 blind cases under the existing `annotation/ANNOTATION_PROTOCOL_v1.md`.
 4. Get a second independent annotator and report Cohen's kappa; do not merge into the 42-question score.
+**DOI:** [10.5281/zenodo.25091198](https://doi.org/10.5281/zenodo.25091198) — dataset inventory, CC-BY-4.0.
