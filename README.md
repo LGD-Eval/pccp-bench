@@ -138,3 +138,7 @@ Assurance Instrument Test Bench（试真台）的 `presets/pccp-bench.json` 把�
    能做的是每次跑分都把分布和空基线打在输出里，让读者自己打折。　而 RSNA 那篇的外部发现（公开摘要普遍缺持续监控与漂移触发）意味着 `hold` 本该更多——这是我方题集的偏差，不是他们的数据问题。
 
 如果你要拿它做论文级结论，这三条就是必须先补的缺口；拿它做工程自检或对外解释，够用。
+
+## Real-world inventory (not part of the 42-question score)
+
+`real_world/` holds **69 FDA-authorized AI devices whose clearance letter was flagged as containing a PCCP**, with submission number, device, company, date, panel and product code. It is an **inventory**, not a labelled set: no `change`, `sources` or `expected_verdict`, and it is **not** counted in the 42-question score. Source and limits: [`real_world/README.md`](real_world/README.md).
